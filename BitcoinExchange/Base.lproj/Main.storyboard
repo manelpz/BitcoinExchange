@@ -1,24 +1,109 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="BitcoinExchange" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="background" translatesAutoresizingMaskIntoConstraints="NO" id="L0h-v4-W1N">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="6fX-jU-LOh" userLabel="Top View">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="386.66666666666669"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="bitcoin-logo-png-image-116590888906pwl8ix5rf" translatesAutoresizingMaskIntoConstraints="NO" id="o8K-K1-TiN">
+                                        <rect key="frame" x="56.666666666666657" y="97.333333333333314" width="280" height="192"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="192" id="CYH-Ol-Va3"/>
+                                            <constraint firstAttribute="width" constant="280" id="xMl-Ba-SWx"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="o8K-K1-TiN" firstAttribute="centerY" secondItem="6fX-jU-LOh" secondAttribute="centerY" id="Hjt-GX-x8G"/>
+                                    <constraint firstItem="o8K-K1-TiN" firstAttribute="centerX" secondItem="6fX-jU-LOh" secondAttribute="centerX" id="gNM-uo-Epu"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="srg-IW-Pbi" userLabel="Button View">
+                                <rect key="frame" x="0.0" y="465.66666666666674" width="393" height="386.33333333333326"/>
+                                <subviews>
+                                    <pickerView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="AX2-Cf-Vje">
+                                        <rect key="frame" x="0.0" y="111.99999999999994" width="393" height="162"/>
+                                        <color key="tintColor" systemColor="tintColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="162" id="mhB-IQ-dSl"/>
+                                            <constraint firstAttribute="width" constant="393" id="o2L-pH-k3T"/>
+                                        </constraints>
+                                    </pickerView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="AX2-Cf-Vje" firstAttribute="centerX" secondItem="srg-IW-Pbi" secondAttribute="centerX" id="1MM-4t-udr"/>
+                                    <constraint firstItem="AX2-Cf-Vje" firstAttribute="centerY" secondItem="srg-IW-Pbi" secondAttribute="centerY" id="6HM-Vi-Psm"/>
+                                </constraints>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Price:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IO3-NP-a2u">
+                                <rect key="frame" x="149" y="386.66666666666669" width="95.333333333333314" height="79"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="79" id="dqb-iJ-V4b"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="40"/>
+                                <color key="textColor" red="0.95635181670000002" green="0.70901674029999995" blue="0.32347267870000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="srg-IW-Pbi" firstAttribute="centerX" secondItem="IO3-NP-a2u" secondAttribute="centerX" id="11o-B2-i9T"/>
+                            <constraint firstItem="srg-IW-Pbi" firstAttribute="trailing" secondItem="6fX-jU-LOh" secondAttribute="trailing" id="1DW-SZ-J44"/>
+                            <constraint firstItem="IO3-NP-a2u" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="5w4-lg-juJ"/>
+                            <constraint firstAttribute="bottom" secondItem="L0h-v4-W1N" secondAttribute="bottom" id="CIu-1j-7It"/>
+                            <constraint firstAttribute="bottom" secondItem="srg-IW-Pbi" secondAttribute="bottom" id="Ehy-CE-GnZ"/>
+                            <constraint firstItem="6fX-jU-LOh" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="Fzm-3n-EDx"/>
+                            <constraint firstItem="L0h-v4-W1N" firstAttribute="leading" secondItem="srg-IW-Pbi" secondAttribute="leading" id="GEj-8B-fMz"/>
+                            <constraint firstAttribute="bottom" secondItem="L0h-v4-W1N" secondAttribute="bottom" id="QHy-qS-rEa"/>
+                            <constraint firstItem="L0h-v4-W1N" firstAttribute="leading" secondItem="6fX-jU-LOh" secondAttribute="leading" id="Ydh-Mu-tFY"/>
+                            <constraint firstItem="IO3-NP-a2u" firstAttribute="top" secondItem="6fX-jU-LOh" secondAttribute="bottom" id="d8d-O8-rvb"/>
+                            <constraint firstAttribute="trailing" secondItem="L0h-v4-W1N" secondAttribute="trailing" id="gKw-d3-twF"/>
+                            <constraint firstItem="L0h-v4-W1N" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="hR8-IC-4L6"/>
+                            <constraint firstItem="L0h-v4-W1N" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="k1u-Zk-eCD"/>
+                            <constraint firstItem="L0h-v4-W1N" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="n0W-u2-7tH"/>
+                            <constraint firstAttribute="bottom" secondItem="L0h-v4-W1N" secondAttribute="bottom" id="njn-iI-2fN"/>
+                            <constraint firstItem="IO3-NP-a2u" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="sZh-BC-wNr"/>
+                            <constraint firstItem="srg-IW-Pbi" firstAttribute="top" secondItem="IO3-NP-a2u" secondAttribute="bottom" id="tYj-KN-XRc"/>
+                            <constraint firstItem="L0h-v4-W1N" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="vR6-dl-65q"/>
+                            <constraint firstItem="L0h-v4-W1N" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="wX4-cp-Eii"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="currencyPicker" destination="AX2-Cf-Vje" id="arm-QT-Ymu"/>
+                        <outlet property="priceLabel" destination="IO3-NP-a2u" id="HJc-Gb-BFY"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="84.507042253521135" y="2.2900763358778624"/>
         </scene>
     </scenes>
+    <resources>
+        <image name="background" width="1024" height="1536"/>
+        <image name="bitcoin-logo-png-image-116590888906pwl8ix5rf" width="1024" height="1024"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="tintColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
 </document>

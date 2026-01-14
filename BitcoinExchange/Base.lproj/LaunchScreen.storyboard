@@ -1,8 +1,10 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
@@ -11,15 +13,68 @@
             <objects>
                 <viewController id="01J-lp-oVM" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="background" translatesAutoresizingMaskIntoConstraints="NO" id="58S-AB-h1p">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                            </imageView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="nBM-XT-aRH" userLabel="center View">
+                                <rect key="frame" x="16" y="362" width="361" height="128"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Bitcoin" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="h4D-hS-7LY">
+                                        <rect key="frame" x="166" y="41" width="114" height="46"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="46" id="KSY-IQ-gOb"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="italicSystem" pointSize="38"/>
+                                        <color key="textColor" red="0.95635181670000002" green="0.70901674029999995" blue="0.32347267870000002" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="bitcoin-logo-png-image-116590888906pwl8ix5rf" translatesAutoresizingMaskIntoConstraints="NO" id="6M2-U2-7yk">
+                                        <rect key="frame" x="92" y="31.666666666666686" width="78" height="65"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="65" id="ZMW-TZ-g84"/>
+                                            <constraint firstAttribute="width" constant="78" id="dbP-Sw-zwb"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="6M2-U2-7yk" firstAttribute="leading" secondItem="nBM-XT-aRH" secondAttribute="leading" constant="92" id="6pT-zb-JUq"/>
+                                    <constraint firstAttribute="height" constant="128" id="Qpw-vL-CHe"/>
+                                    <constraint firstItem="h4D-hS-7LY" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="nBM-XT-aRH" secondAttribute="leading" constant="20" symbolic="YES" id="ayg-0W-Jz6"/>
+                                    <constraint firstItem="6M2-U2-7yk" firstAttribute="centerY" secondItem="nBM-XT-aRH" secondAttribute="centerY" id="cCw-Cl-Ig1"/>
+                                    <constraint firstAttribute="trailing" secondItem="h4D-hS-7LY" secondAttribute="trailing" constant="81" id="oWP-ua-0FV"/>
+                                    <constraint firstItem="6M2-U2-7yk" firstAttribute="centerY" secondItem="h4D-hS-7LY" secondAttribute="centerY" id="qD6-3l-g8A"/>
+                                    <constraint firstAttribute="width" constant="361" id="rmX-h1-bdH"/>
+                                </constraints>
+                            </view>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="58S-AB-h1p" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="4vP-Vc-1Dg"/>
+                            <constraint firstItem="58S-AB-h1p" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" id="IlT-GW-eNd"/>
+                            <constraint firstItem="nBM-XT-aRH" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="Iz8-xv-mhL"/>
+                            <constraint firstAttribute="bottom" secondItem="58S-AB-h1p" secondAttribute="bottom" id="JJK-lP-ahi"/>
+                            <constraint firstAttribute="bottom" secondItem="58S-AB-h1p" secondAttribute="bottom" id="MrN-Rb-OGY"/>
+                            <constraint firstItem="58S-AB-h1p" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" id="T9z-CO-kJX"/>
+                            <constraint firstItem="nBM-XT-aRH" firstAttribute="centerY" secondItem="Ze5-6b-2t3" secondAttribute="centerY" id="YB5-OP-3UW"/>
+                            <constraint firstItem="58S-AB-h1p" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="m8F-Mc-ZBb"/>
+                            <constraint firstAttribute="trailing" secondItem="58S-AB-h1p" secondAttribute="trailing" id="yj8-jz-as2"/>
+                        </constraints>
                     </view>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="53" y="375"/>
+            <point key="canvasLocation" x="51.145038167938928" y="373.23943661971833"/>
         </scene>
     </scenes>
+    <resources>
+        <image name="background" width="1024" height="1536"/>
+        <image name="bitcoin-logo-png-image-116590888906pwl8ix5rf" width="1024" height="1024"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
 </document>
