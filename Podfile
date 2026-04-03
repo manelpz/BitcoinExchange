@@ -1,0 +1,26 @@
+# Uncomment the next line to define a global platform for your project
+# platform :ios, '13.0'
+
+target 'BitcoinExchange' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+
+  # Pods for BitcoinExchange
+    pod 'Alamofire'
+    pod 'SwiftyJSON'
+
+  target 'BitcoinExchangeTests' do
+    inherit! :search_paths
+    # Pods for testing
+  end
+
+  target 'BitcoinExchangeUITests' do
+    # Pods for testing
+  end
+
+end
+
+
+
+79
+48
